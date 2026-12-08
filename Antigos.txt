@@ -1,0 +1,10 @@
+Antigos
+actual: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/ActualBudget/icon.svg
+wealthfolio: https://cdn.jsdelivr.net/gh/selfhst/icons/png/wealthfolio.png
+affine: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/affine.png
+convertX: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/convertx.png
+stirlingPDF: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/stirling-pdf.png
+crafty: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/Crafty/icon.svg
+AdGuard Home: https://cdn.jsdelivr.net/gh/IceWhaleTech/CasaOS-AppStore@main/Apps/AdGuardHome/icon.svg
+caddy: https://www.svgrepo.com/show/373487/caddy.svg
+Filebrowser: https://cdn.jsdelivr.net/gh/selfhst/icons/png/file-browser.png
